@@ -1,93 +1,96 @@
-# ✦ Raifox: Season One — Офіційний Веб-Довідник ✦
+# ✦ Raifox: Season One — Official Web Guide ✦
 
-> **Сучасна інтерактивна база знань для гравців сервера Raifox: Season One.**  
-> Повний посібник із усіх правил, 4 рас, механік міста, босів, шлюбу, економіки, івентів та 56 серверних команд (`22` теми, `259` карток).
+> **Modern interactive knowledge base for players of the Raifox: Season One server.**  
+> Complete handbook covering all rules, 4 playable races, city mechanics, bosses, marriage, economy, events, city raids, and 56 server commands (`23` topics, `301` subtopics in a clean single-page layout — in **English** by default with an instant **English / Ukrainian** language switcher).
 
-Сайт реалізовано як повністю автономний файл [`index.html`](index.html), що генерується скриптом [`build_site.py`](build_site.py) без зовнішніх залежностей, оптимізований для читання як онлайн-довідник (Wiki / Docs) та готовий до хостингу на **GitHub Pages**.
-
----
-
-## 🧭 Як влаштований довідник
-
-### 1. Зручна структура (Sidebar & Breadcrumbs)
-- **Бічна панель ліворуч**:
-  - Містить швидкий пошуковий рядок по темах (`Фільтр тем...`).
-  - Дерево розділів: усі **4 великі частини** та **22 тематичні розділи** (від «1. Вступ та огляд» до фінального «22. Список команд сервера»).
-  - На кожній темі вказано бейдж із кількістю сторінок/карток (наприклад, `20 с.`).
-- **Хлібні крихти (Breadcrumbs)** вгорі сторінки показують поточну частину та тему.
-- **Швидкий перехід**: унизу кожної теми розташовані картки переходу `« Попередня тема` та `Наступна тема »`.
-- **Мобільна адаптація**: на смартфонах меню тем ховається в кнопку `☰ Меню тем`.
-
-### 2. Інтерактивні фічі та блоки
-- 📋 **Копіювання команд в 1 клік**:
-  - Будь-яка серверна команда в тексті (наприклад, `/faction`, `/fspawnpoint`, `/bounty`, `/marry tp`) оформлена інтерактивною плашкою.
-  - Натисніть на команду — вона миттєво скопіюється в буфер обміну з повідомленням `✓ Скопійовано: /команда`.
-- 📍 **Координати столиць**:
-  - Координати спавнів рас (наприклад, `📍 (-5000, -5000)`) підсвічені бейджами для зручної навігації.
-- 🎨 **Minecraft-кольори та стилі**:
-  - Усі кольорові коди гри (`§6` золото, `§a` зелений, `§c` червоний, `§e` жовтий тощо) адаптовані під обрану тему.
-
-### 3. Швидкі інструменти в шапці сайту
-- 🔍 **Глобальний пошук (<kbd>Ctrl + K</kbd> або клавіша <kbd>/</kbd>)**:
-  - Пошук за будь-яким словом, механікою чи командою з фільтром по всіх 4 частинах довідника.
-  - Показує фрагмент із підсвічуванням збігу та переводить безпосередньо на потрібну картку.
-- ⌘ **Каталог усіх команд (`⌘ Команди`)**:
-  - Відкриває довідник із **56 команд** сервера, поділених на 7 категорій: *Фракції*, *Влада & Лідер*, *Економіка & Резиденції*, *Шлюб*, *Тюрма & Розшук*, *Боси & Реліквії* та *Адмін & Івенти*.
-  - Кожна команда містить опис, актуальні аліаси та кнопку швидкого копіювання.
-- 🛡️ **Порівняння 4 рас (`🛡️ Фракції`)**:
-  - Зведена картка ключових особливостей Ельфів (лук, самонаведення, 7 спецстріл, стелс, фермерство), Дворфів (бур `3х3` / Vein Miner, сокира-бумеранг, самонавідні ракети, золотий сет, ковальство), Кіцуне (`20%` ухилення, форма лисиці `/fox`, два мечі `+56.25%` і Тіньовий крок, ягоди та крадіжки) і Падших (`+2` броні й атаки, інверсія Візеру, удар щитом, Вартові Скалку, сканер і видобуток спавнерів).
-- ⭐ **Закладки**:
-  - Натискайте `⭐` на будь-якій картці, щоб зберегти її у `localStorage` браузера.
-- 🎨 **Вибір теми**:
-  - 🌙 **Темна** — за замовчуванням, контрастна тема.
-  - 📜 **Пергамент** — теплий RPG-стиль.
-  - ☀️ **Світла** — чистий стиль документації.
+The website is built as a completely self-contained [`index.html`](index.html) file with zero external dependencies, optimized for reading as an online wiki/docs site and ready to host on **GitHub Pages**.
 
 ---
 
-## 📚 Зміст довідника (4 частини, 22 теми)
+## 🧭 Guide Architecture & Features
 
-- **Частина I: Фракції та Раси**: `1. Вступ та огляд` · `2. Ельфи та стріли` · `3. Дворфи-майстри` · `4. Кіцуне-хижаки` · `5. Падші та темрява`
-- **Частина II: Влада та Місто**: `6. Канали чату` · `7. Влада, Мир та Війна` · `8. Професії міста` · `9. Казна та ядра` · `10. Приват міста`
-- **Частина III: Світ та Економіка**: `11. Індустрія міста` · `12. Щоденні Мега-Боси` · `13. Тижневий Дракон` · `14. Яйце Дракона` · `15. Магазини гравців`
-- **Частина IV: Закони та Механіки**: `16. Корисні механіки` · `17. Система шлюбу` · `18. Розшук та Полювання` · `19. Тюрма та Вигнання` · `20. Рівень Міста` · `21. Івенти та Режими` · `22. Список команд сервера` *(фінальна тема)*
+### 1. Single-Page Topic View & Navigation (Sidebar, Breadcrumbs & Jumpers)
+- **Each topic is one readable article**: instead of dozens of tiny in-game book pages, each topic is presented on a single clean page with structured paragraphs, bullet lists, and highlighted callouts (`✦`).
+- **Subtopic Jumper & Sticky TOC**:
+  - Directly below each topic header is a compact **`🧭 Subtopic Jumper`** bar with quick jump pills to every subtopic (`#topic-X/sec-...`).
+  - On wide screens, a sticky **“📑 Section Subtopics”** table of contents appears on the right and highlights the active section as you scroll.
+- **Left Sidebar**:
+  - Instant topic filter input (`Filter topics...`).
+  - Structured chapter tree: all **4 parts** and **23 topics** (from `1. Introduction & Overview` to `22. Server Command List` and `23. City Raid`) with subtopic count badges (e.g., `28 sec.`).
+- **Breadcrumbs** at the top show the current part and topic.
+- **Previous / Next topic cards** at the bottom allow quick sequential reading (`« Previous topic` / `Next topic »`).
+- **Mobile responsive**: on small screens the sidebar collapses into the `☰ Topics menu` button.
+
+### 2. Interactive Content Features
+- 📋 **One-Click Command Copying**:
+  - Every server command in the text (e.g., `/faction`, `/fspawnpoint`, `/bounty`, `/marry tp`) renders as an interactive chip.
+  - Click any command chip to copy it straight to your clipboard with a `✓ Copied: /command` toast notification.
+- 🔗 **Direct Subtopic Permalinks**: each section includes a `🔗` button to copy a direct link like `#topic-2/sec-2-10` that opens and scrolls straight to that subtopic.
+- 📍 **Capital Coordinates**:
+  - Race capital spawn coordinates (e.g., `📍 (-5000, -5000)`) are highlighted as badges for fast navigation.
+- 🎨 **Minecraft Color Styling**:
+  - Classic formatting colors (`§6` gold, `§a` green, `§c` red, `§e` yellow, etc.) automatically adapt to dark, parchment, and light themes.
+
+### 3. Quick Header Tools
+- 🌐 **Language Switcher (`EN | УКР`)**:
+  - Opens in **English** by default (or respects `?lang=en` / `?lang=uk` query parameters and saves manual picks in `localStorage`).
+  - Instantly switches all 23 topics (301 subtopics), sidebar, search index, 56 commands, faction comparison cards, modals, and UI labels between **English** and **Ukrainian** without leaving your current topic.
+- 🔍 **Global Search (<kbd>Ctrl + K</kbd> or <kbd>/</kbd>)**:
+  - Searches keywords, mechanics, and commands across all 301 subtopics in the active language, with chapter filter pills across all 4 parts.
+  - Clicking a search result opens that topic and scrolls straight to the matching subtopic.
+- ⌘ **Server Command Reference (`⌘ Commands`)**:
+  - Lists **56 server commands** grouped into 7 categories: *Factions*, *Power & Leader*, *Economy & Residences*, *Marriage*, *Prison & Bounty*, *Bosses & Relics*, and *Admin & Events*.
+  - Includes command descriptions, aliases, category filters, and one-click copy buttons.
+- 🛡️ **4 Races Comparison (`🛡️ Factions`)**:
+  - Quick comparison matrix for **Elves** (bows, homing shots, 7 special off-hand arrows, stealth, farming), **Dwarves** (`3x3` rock drill & Vein Miner, boomerang axe, homing crossbow rockets, golden set bonus, smithing), **Kitsune** (`20%` dodge, `/fox` morph, dual swords `+56.25%` speed & Shadow Step, berries, pickpocketing), and **Fallen** (`+2` armor & attack, Wither inversion, shield bash, Sculk Guardians, undead diet, spawner mining).
+- ⭐ **Bookmarks**:
+  - Click `⭐` on any subtopic to save it in browser `localStorage` and revisit it anytime via **Bookmarks**.
+- 🎨 **Theme Selector**:
+  - 🌙 **Dark** — high-contrast dark mode (default).
+  - 📜 **Parchment** — warm RPG parchment palette.
+  - ☀️ **Light** — clean light documentation mode.
 
 ---
 
-## ⌨️ Гарячі клавіші (Keyboard Shortcuts)
+## 📚 Table of Contents (4 Parts, 23 Topics)
 
-| Клавіша | Дія |
+- **Part I: Factions & Races**: `1. Introduction & Overview` · `2. Elves & Arrows` · `3. Dwarf Craftsmen` · `4. Kitsune Predators` · `5. Fallen & Darkness`
+- **Part II: Power & City**: `6. Chat Channels` · `7. Power, Peace & War` · `8. City Professions` · `9. Treasury & Cores` · `10. City Claiming` · `23. City Raid`
+- **Part III: World & Economy**: `11. City Industry` · `12. Daily Mega-Bosses` · `13. Weekly Dragon` · `14. Dragon Egg` · `15. Player Shops`
+- **Part IV: Laws & Mechanics**: `16. Useful Mechanics` · `17. Marriage System` · `18. Bounty & Hunting` · `19. Prison & Exile` · `20. City Level` · `21. Events & Modes` · `22. Server Command List`
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Key | Action |
 | :--- | :--- |
-| <kbd>/</kbd> або <kbd>Ctrl</kbd> + <kbd>K</kbd> | Відкрити глобальний пошук |
-| <kbd>Esc</kbd> | Закрити пошук або відкрите модальне вікно |
+| <kbd>/</kbd> or <kbd>Ctrl</kbd> + <kbd>K</kbd> | Open global search |
+| <kbd>Esc</kbd> | Close search or any open modal |
 
 ---
 
-## 🚀 Як опублікувати сайт на GitHub Pages
+## 🚀 Deploying to GitHub Pages
 
-1. **Завантаження файлів на GitHub**:
-   - Створіть репозиторій на GitHub (наприклад, `raifox-guide`).
-   - Завантажте файли [`index.html`](index.html) та [`README.md`](README.md) у корінь репозиторію.
-2. **Активація хостингу**:
-   - Відкрийте репозиторій на GitHub і перейдіть у вкладку **Settings** (Налаштування).
-   - У лівому меню виберіть розділ **Pages**.
-   - У блоці **Build and deployment**:
-     - **Source**: виберіть `Deploy from a branch`.
-     - **Branch**: виберіть гілку `main` (або `master`) та директорію `/ (root)`.
-     - Натисніть **Save**.
-3. **Готово!**  
-   Через 1–2 хвилини сайт стане доступним за адресою:  
-   `https://<ваш-нікнейм>.github.io/<назва-репозиторію>/`
+1. **Upload Files to GitHub**:
+   - Create or open your GitHub repository (e.g., `Raifox-SMP-mod-guide-website`).
+   - Upload [`index.html`](index.html) and [`README.md`](README.md) to the repository root (`/`).
+2. **Enable GitHub Pages**:
+   - Open the repository on GitHub and go to **Settings**.
+   - Select **Pages** in the left sidebar.
+   - Under **Build and deployment**:
+     - **Source**: choose `Deploy from a branch`.
+     - **Branch**: choose `main` (or `master`) and `/ (root)`.
+     - Click **Save**.
+3. **Done!**  
+   Within 1–2 minutes the guide will be live at:  
+   `https://<your-username>.github.io/<repository-name>/`
 
 ---
 
-## 🔄 Як оновити сайт при змінах
+## 🔄 Updating the Bilingual Guide
 
-Контент веб-довідника, каталог команд (`commands_db`) та зведення фракцій формуються скриптом [`build_site.py`](build_site.py) (із використанням `TOPIC_OVERRIDES` та базових сторінок із [`GuideBookManager.java`](src/main/java/raifox/season/one/book/GuideBookManager.java)):
+[`index.html`](index.html) stores both English and Ukrainian datasets directly inside its embedded script (`TOPIC_DOCS_BY_LANG`, `PARTS_DATA_BY_LANG`, `SEARCH_INDEX_BY_LANG`, `COMMANDS_DB_BY_LANG`, `FACTIONS_MODAL_BY_LANG`, and `UI_TEXT`) so the site stays 100% static and self-contained without a build backend:
 
-1. Внесіть потрібні зміни до [`build_site.py`](build_site.py).
-2. У терміналі / PowerShell у корені проєкту запустіть:
-   ```powershell
-   python build_site.py
-   ```
-3. Скрипт згенерує оновлений [`index.html`](index.html) — завантажте його на GitHub.
+- Edit either the `en` or `uk` data objects directly inside [`index.html`](index.html) (or keep both in sync whenever adding new topics or commands) and push the updated [`index.html`](index.html) to GitHub.
+- *(Note: [`build_site.py`](build_site.py) was used to generate the earlier 22-topic single-language layout from [`GuideBookManager.java`](src/main/java/raifox/season/one/book/GuideBookManager.java) and does not include Topic 23 or the bilingual dataset.)*
